@@ -21,8 +21,11 @@ Tenho interesse em aprender e aplicar boas práticas de qualidade de software em
 
 ## Projetos
 
-🔹 QA E-commerce Testing — Projeto de portfólio para planejamento, execução e documentação de testes em uma aplicação de comércio eletrônico.
+### 🧪 QA
+- **QA E-commerce Testing** — Projeto de portfólio para planejamento, execução e documentação de testes em uma aplicação de comércio eletrônico.
 
+### ⚡ Eletrônica e sistemas embarcados
+- **Painel Kiara ESP32 + ST7789** — Projeto utilizando ESP32-C3 e display TFT ST7789, com exibição de imagens e animações GIF.
 ## Objetivo profissional
 
 Busco uma oportunidade de estágio em QA para desenvolver minhas habilidades técnicas e contribuir com a qualidade de produtos de software.
