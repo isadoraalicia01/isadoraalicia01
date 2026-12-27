@@ -2,7 +2,9 @@
 
 🎓 Estudante de Análise e Desenvolvimento de Sistemas.
 
-🧪 Interessada em Quality Assurance (QA), com foco em testes de software, identificação de falhas e garantia da qualidade.
+🧪 **QA | Projetos de eletrônica e sistemas embarcados ⚡**
+
+Explorando ESP32, Arduino, microcontroladores e novas ideias com tecnologia.
 
 ## Sobre mim
 
